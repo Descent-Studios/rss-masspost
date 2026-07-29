@@ -1,0 +1,32 @@
+feed: https://snailmusic.cc/rss.xml
+whitelist: true
+include:
+  - Music
+  - Website
+blacklist: true
+exclude:
+  - A
+  - B
+  - C
+data: data.log
+
+integrations:
+  discord:
+    url: webhook url
+    exclude:
+      - Website
+  bluesky:
+    service: https://bsky.social
+    username: updates.snailmusic.cc
+    password: password123
+    include:
+      - Music
+    sessionfile: .bsky.session
+  tumblr:
+    blogidentifier: snailupdates
+    consumerkey: sdflkjsdjkl
+    consumersecret: sdfjldfjklssdkjl
+    token: sdjafjklsfadjklsdfa
+    tokensecret: sdfjsdfkljklfds
+
+    
