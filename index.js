@@ -187,6 +187,8 @@ if (config.integrations.discord) {
 const tumTitleLimit = 4096
 const tumContentLimit = 4096
 if (config.integrations.tumblr) {
+    console.log("Updating Tumblr...");
+    
     let {blogidentifier, consumerkey, consumersecret, token, tokensecret, include, exclude} = config.integrations.tumblr
     const client = createClient({
         consumer_key: consumerkey,
@@ -255,5 +257,6 @@ if (config.integrations.tumblr) {
             source_url: config.feed
         })
     }
+    console.log("Done with Tumblr");
 }
 //#endregion
