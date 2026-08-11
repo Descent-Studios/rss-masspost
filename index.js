@@ -55,14 +55,7 @@ if (config.integrations.bluesky) {
     const agent = new AtpAgent({
         service
     })
-    const session = (() => {
-        try {
-            let sessiondata = readFileSync(sessionfile, {encoding:"utf-8"})
-            return JSON.parse(sessiondata)
-        } catch (e) {
-            return undefined
-        }
-    })()
+    const session = undefined
     if (session) {
         agent.resumeSession(session)
     }
